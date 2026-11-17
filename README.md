@@ -37,6 +37,7 @@ pnpm run lint:check  # ESLint 检查，不自动修复
 pnpm run test        # Node test runner
 pnpm run build       # 构建 core 和 React/AntD 发布包
 pnpm run site:build  # 构建文档站
+pnpm run build:all   # 依次执行类型检查、发布包构建和文档站构建
 ```
 
 当前仓库存在 `pnpm-lock.yaml`，默认使用 pnpm。
