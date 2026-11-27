@@ -69,7 +69,7 @@
 
 - 相邻 `../dynamic-form.sidecar/` 用于复杂需求的 RM、开发 task、Agent plan、decision、run、validation note 和 handoff；产品源码与长期项目文档仍留在本仓库。
 - 简单且边界明确的工作可以直接执行。涉及 Sidecar task 时，先读取 Sidecar 的 `AGENTS.md`、`sidecar.config.json`、`index.json` 和目标 task/plan；只执行 `execution/ready` 或 `execution/running` 的 task。
-- 主仓库提交直接执行 task 时使用 `Plan-Item: <taskId>`；仅相关时使用 `Related-Plan: <id>`。完整流程见 [Agent 工作流](docs/agents/workflow.md)。
+- 主仓库提交直接执行 task 时使用 `Sidecar-Task: <taskId>`；仅相关时使用 `Sidecar-Related: <id>`。完整流程见 [Agent 工作流](docs/agents/workflow.md)。
 - 执行记录、验证摘要和 handoff 写入 Sidecar；只有可复用的长期知识才提炼到 `docs/agents/`。
 - Sidecar 与主仓库都不得跟踪凭据、个人身份、原始日志或机器专属路径；具体边界见 [信息披露策略](docs/agents/disclosure-policy.md)。
 

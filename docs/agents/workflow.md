@@ -23,7 +23,7 @@
 
 ## 提交关联
 
-主仓库提交直接执行 Sidecar task 时使用 `Plan-Item: <taskId>`；仅与 task 相关但不执行该 task 时使用 `Related-Plan: <id>`。提交作者和其他 Git 安全要求以根 `AGENTS.md` 为准。
+主仓库提交直接执行 Sidecar task 时使用 `Sidecar-Task: <taskId>`；仅与 task 相关但不执行该 task 时使用 `Sidecar-Related: <id>`。提交作者和其他 Git 安全要求以根 `AGENTS.md` 为准。
 
 ## 信息边界
 

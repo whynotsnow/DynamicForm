@@ -32,7 +32,7 @@ function fail(message) {
 if (!root) fail("Sidecar directory was not found.");
 const runtime = [root, ...defaults].map((directory) => resolve(directory, "tools/sidecar/status_sidecar.py"))
   .find((candidate) => existsSync(candidate));
-if (!runtime) fail("Install the Sidecar v3.1 tooling in the active adjacent repository.");
+if (!runtime) fail("Install the Sidecar v3.2 tooling in the active adjacent repository.");
 const child = spawnSync(process.env.SIDECAR_PYTHON || "python3", ["-B", runtime, root, ...args], { stdio: "inherit" });
 if (child.error) fail("Could not start Python for the Sidecar status command.");
 process.exitCode = child.status ?? 1;
